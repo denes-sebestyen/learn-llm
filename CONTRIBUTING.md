@@ -10,7 +10,7 @@ A projekt jelenleg elsősorban a tartalom kialakítására koncentrál. Később
 
 A tananyag széles közönségnek szól: olyanoknak is, akik most találkoznak először LLM-alapú alkalmazásokkal, és olyanoknak is, akik már rendszeresen használják őket, de bizonyos készségeiket szeretnék fejleszteni.
 
-Nem feltételezünk informatikai előképzettséget.
+Az I. kötetben nem feltételezünk informatikai előképzettséget. A II. kötet programozási alapismeretekre, a III. kötet szoftverfejlesztési tapasztalatra épít. Az egyes kötetek tanulási céljai határozzák meg a szükséges technikai mélységet.
 
 Ez nem jelenti azt, hogy minden technikai részletet kerülni kell. Ha egy fogalom segít jó mentális modellt kialakítani, érdemes elmagyarázni — de csak olyan mélységben, amely a használat szempontjából hasznos.
 
@@ -134,7 +134,7 @@ Nem cél, hogy minden apró módosításhoz bonyolult folyamat tartozzon. A PR e
 Érdemes végignézni:
 
 - [ ] Világos, mit szeretne megtanítani a változtatás?
-- [ ] Érthető informatikai előképzettség nélkül is?
+- [ ] Érthető az adott kötet deklarált előismereteivel?
 - [ ] Az új fogalmakat megmagyarázza, mielőtt használja őket?
 - [ ] Nem téveszti össze a gördülékeny magyarázatot a pontossággal?
 - [ ] A példák tényleg azt demonstrálják, amit tanítani szeretnénk?
