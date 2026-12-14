@@ -6,6 +6,12 @@ Gyakorlati tananyag nagy nyelvi modellek (LLM-ek) értő, hatékony és kritikus
 
 A cél nem „varázspromptok” megtanítása, hanem annak megértése, hogyan érdemes LLM-ekkel együtt dolgozni, mikor bízhatunk a válaszban, mikor kell ellenőrizni, és hogyan használhatjuk ezeket a rendszereket gondolkodási és munkatársként.
 
+## Tanulási útvonalak
+
+- **I. LLM-műveltség** — az alábbi tíz modul, informatikai előképzettség nélkül.
+- [II. Fejlesztés AI-val (tervezet)](volumes/ai-assisted-development.md) — programozási alapismeretekkel.
+- [III. AI-alapú rendszerek fejlesztése (tervezet)](volumes/ai-engineering.md) — szoftverfejlesztőknek.
+
 ## Tervezett modulok
 
 1. **Mi az AI, mi az LLM, és mire jó?** — Alapvető mentális modell; AI és LLM különbsége; kereső, adatbázis és LLM; hallucináció; tipikus erősségek és korlátok.
