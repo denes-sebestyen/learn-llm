@@ -25,6 +25,7 @@ async function writeDoc(sourceUrl, targetUrl, fallbackTitle, transform = (value)
 
 await rm(docsDir, { recursive: true, force: true });
 await mkdir(modulesTarget, { recursive: true });
+await mkdir(new URL('volumes/', docsDir), { recursive: true });
 
 const moduleFiles = [
   '01-mi-az-llm.md',
@@ -53,12 +54,17 @@ await writeDoc(
   'Konkrét példa: ChatGPT',
 );
 
+for (const file of ['ai-assisted-development.md', 'ai-engineering.md']) {
+  await writeDoc(new URL(`../volumes/${file}`, import.meta.url), new URL(`volumes/${file}`, docsDir), basename(file, '.md'));
+}
+
 await writeDoc(
   new URL('../index.md', import.meta.url),
   new URL('../src/content/docs/index.md', import.meta.url),
   'learn-llm',
   (markdown) => markdown
     .replaceAll('(modules/', '(/modules/')
+    .replaceAll('(volumes/', '(/volumes/')
     .replaceAll('.md)', '/)')
     .replace('(chatgpt-peldak.md)', '(/chatgpt-peldak/)'),
 );
