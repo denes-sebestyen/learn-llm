@@ -8,7 +8,7 @@ Rather than teaching collections of "perfect prompts" or prompt-engineering tric
 
 ## What the course covers
 
-The course currently consists of ten modules covering:
+Volume I currently consists of ten modules covering:
 
 - a practical mental model of AI and LLMs;
 - writing useful requests with appropriate context and constraints;
@@ -22,6 +22,13 @@ The course currently consists of ten modules covering:
 - privacy, data minimization, and sensible handling of sensitive information.
 
 The Hungarian course homepage and the individual modules are available in [`index.md`](index.md) and the [`modules`](modules/) directory.
+
+## Developer volumes (draft)
+
+- [Volume II — AI-assisted development](volumes/ai-assisted-development.md): effective, critical use of AI in software engineering.
+- [Volume III — AI engineering](volumes/ai-engineering.md): building reliable LLM-based applications, MCP integrations and agents.
+
+Both outlines are proposals, not completed courses. The original course remains accessible without technical prerequisites.
 
 ## Adaptive assessment
 
