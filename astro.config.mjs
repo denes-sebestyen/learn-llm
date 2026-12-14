@@ -15,11 +15,13 @@ export default defineConfig({
       sidebar: [
         { label: 'Kezdőlap', link: '/' },
         {
-          label: 'Modulok',
+          label: 'I. LLM-műveltség',
           items: [
             { autogenerate: { directory: 'modules' } },
           ],
         },
+        { label: 'II. Fejlesztés AI-val (tervezet)', link: '/volumes/ai-assisted-development/' },
+        { label: 'III. AI engineering (tervezet)', link: '/volumes/ai-engineering/' },
         { label: 'Konkrét példa: ChatGPT', link: '/chatgpt-peldak/' },
       ],
     }),
